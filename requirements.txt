@@ -7,4 +7,5 @@ pinecone[grpc]
 langchain_community
 langchain-pinecone
 langchain_experimental
+gunicorn
 -e .
