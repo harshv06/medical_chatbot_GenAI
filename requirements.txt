@@ -8,4 +8,5 @@ langchain_community
 langchain-pinecone
 langchain_experimental
 gunicorn
+langchain_groq
 -e .
